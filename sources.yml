@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: bronze
+    database: workspace
+    schema: orders_bronze
+    tables:
+      - name: orders
+      - name: payments
+      - name: deliveries
